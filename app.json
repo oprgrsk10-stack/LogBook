@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "LogBook",
+    "slug": "data-mac-flow",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.kamu.macdata"
+    }
+  }
+}
